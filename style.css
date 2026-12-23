@@ -1,0 +1,168 @@
+
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #080706;
+    color: white;
+    font-family: Arial, sans-serif;
+    touch-action: none;
+    user-select: none;
+}
+
+#game {
+    position: fixed;
+    inset: 0;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+#intro, #ending {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background: #17130b;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+}
+
+#intro h1 {
+    color: #e6ce65;
+    font-size: clamp(35px, 9vw, 65px);
+    letter-spacing: 5px;
+}
+
+#intro p {
+    color: #b7a982;
+    font-size: 15px;
+}
+
+button {
+    border: 1px solid #d5bd62;
+    color: #f1df91;
+    background: #302713;
+    padding: 15px 35px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    background: #685329;
+}
+
+#hud {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 2;
+    pointer-events: none;
+    text-shadow: 2px 2px 4px black;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.level {
+    color: #e7d078;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#objective {
+    color: white;
+    margin-bottom: 8px;
+}
+
+#status {
+    color: #d3c28a;
+}
+
+#crosshair {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 22px;
+    color: #ffffff99;
+    pointer-events: none;
+}
+
+#mobileControls {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    left: 20px;
+    right: 20px;
+    height: 150px;
+    z-index: 5;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#joystick {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    border: 2px solid #ffffff55;
+    background: #ffffff16;
+    position: relative;
+    touch-action: none;
+}
+
+#stick {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    background: #d5c58b99;
+    border: 2px solid #eee0b0;
+    border-radius: 50%;
+    left: 32px;
+    top: 32px;
+}
+
+#flashButton {
+    width: 80px;
+    height: 65px;
+    border-radius: 12px;
+    padding: 5px;
+    font-size: 12px;
+    background: #17140fbb;
+}
+
+#message {
+    position: fixed;
+    z-index: 4;
+    bottom: 190px;
+    width: 100%;
+    text-align: center;
+    color: #e9d99b;
+    font-size: 13px;
+    letter-spacing: 2px;
+    pointer-events: none;
+}
+
+#ending {
+    display: none;
+}
+
+#ending h1 {
+    color: #d8c477;
+}
+
+@media (pointer: coarse) {
+    #mobileControls {
+        display: flex;
+    }
+}
