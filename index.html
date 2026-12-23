@@ -3,10 +3,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="theme-color" content="#17130b">
     <title>THE BACKROOMS</title>
+    <link rel="icon" href="data:,">
     <link rel="stylesheet" href="style.css">
 
     <script type="importmap">
@@ -25,7 +25,8 @@
         <h1>THE BACKROOMS</h1>
         <p>LEVEL 0</p>
         <p>You don't remember how you got here.</p>
-        <p>Find the exit.</p>
+        <p>Something is hiding in these rooms.</p>
+        <p>Find the green EXIT door.</p>
         <button id="startButton">ENTER</button>
     </div>
 
@@ -33,6 +34,7 @@
         <div class="level">LEVEL 0</div>
         <div id="objective">FIND THE EXIT</div>
         <div id="status">FLASHLIGHT: ON</div>
+        <div id="monsterStatus">SIGNAL: CLEAR</div>
     </div>
 
     <div id="crosshair">+</div>
@@ -41,19 +43,18 @@
         <div id="joystick">
             <div id="stick"></div>
         </div>
-
         <button id="flashButton">LIGHT</button>
     </div>
 
     <div id="message"></div>
 
     <div id="ending">
-        <h1>YOU ESCAPED?</h1>
-        <p>Or did you?</p>
+        <h1 id="endingTitle">YOU ESCAPED</h1>
+        <p id="endingText">You made it out.</p>
         <button onclick="location.reload()">PLAY AGAIN</button>
     </div>
 
     <script type="module" src="game.js"></script>
-
 </body>
 </html>
+    

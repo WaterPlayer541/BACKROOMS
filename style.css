@@ -64,6 +64,7 @@ button:active {
 }
 
 #hud {
+    display: none;
     position: fixed;
     top: 15px;
     left: 15px;
@@ -80,13 +81,16 @@ button:active {
     margin-bottom: 8px;
 }
 
-#objective {
-    color: white;
+#objective, #status, #monsterStatus {
     margin-bottom: 8px;
 }
 
 #status {
     color: #d3c28a;
+}
+
+#monsterStatus {
+    color: #a7d68a;
 }
 
 #crosshair {
@@ -102,10 +106,10 @@ button:active {
 #mobileControls {
     display: none;
     position: fixed;
-    bottom: 25px;
+    bottom: 20px;
     left: 20px;
     right: 20px;
-    height: 150px;
+    height: 140px;
     z-index: 5;
     align-items: center;
     justify-content: space-between;
@@ -130,6 +134,7 @@ button:active {
     border-radius: 50%;
     left: 32px;
     top: 32px;
+    pointer-events: none;
 }
 
 #flashButton {
@@ -144,13 +149,14 @@ button:active {
 #message {
     position: fixed;
     z-index: 4;
-    bottom: 190px;
+    bottom: 175px;
     width: 100%;
     text-align: center;
     color: #e9d99b;
     font-size: 13px;
     letter-spacing: 2px;
     pointer-events: none;
+    text-shadow: 2px 2px 4px black;
 }
 
 #ending {
